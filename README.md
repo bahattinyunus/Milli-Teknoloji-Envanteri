@@ -424,3 +424,7 @@ Milli Teknoloji Envanteri açık kaynaklı, şeffaf ve kurumsal bir bilgi bankas
   <b>"Yarın Değil, Şimdi! Gelecek Burada."</b> 🇹🇷<br/>
   <i>Milli Savunma Sanayii & Türk Mühendisliğinin Hizmetindedir.</i>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
